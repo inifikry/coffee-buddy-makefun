@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty `u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f`.
 
-`main.py` draws a cute tiny robot buddy holding a cup of coffee and writes it to `/output/entry.png` (768x768 PNG, 180,930 bytes):
+`main.py` draws a cute tiny robot buddy holding a cup of coffee and writes it to `/output/entry.png` (768x768 PNG, 38,353 bytes, standard library only, no third-party packages):
 
 ![Tiny robot buddy holding a cup of coffee](entry.png)
 
